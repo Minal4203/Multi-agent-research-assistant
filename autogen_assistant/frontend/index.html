@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AutoGen Research Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <h1>AutoGen Multi‑Agent Research Assistant</h1>
+        <p>Enter a topic and see the Researcher, Analyzer, and Writer collaborate.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Run Research</h2>
+        <form id="research-form">
+          <label for="task">Task</label>
+          <textarea id="task" placeholder="e.g., Compare LLM agent frameworks and recommend one." rows="3"></textarea>
+
+          <div class="row">
+            <div class="col">
+              <label for="turns">Turns per stage</label>
+              <select id="turns">
+                <option>4</option>
+                <option selected>6</option>
+                <option>8</option>
+              </select>
+            </div>
+            <div class="col">
+              <label class="checkbox">
+                <input type="checkbox" id="exec" />
+                Enable code execution (User agent)
+              </label>
+            </div>
+          </div>
+
+          <button id="run-btn" type="submit">Run</button>
+          <span id="status" class="status"></span>
+        </form>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h3>Research Summary</h3>
+          <pre id="research" class="output"></pre>
+        </div>
+        <div class="card">
+          <h3>Analysis Summary</h3>
+          <pre id="analysis" class="output"></pre>
+        </div>
+        <div class="card">
+          <h3>Final Report</h3>
+          <pre id="final" class="output"></pre>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Plan & Write Research Paper</h2>
+        <form id="paper-form">
+          <div class="row">
+            <div class="col">
+              <label for="style">Style</label>
+              <select id="style">
+                <option value="">Neutral</option>
+                <option value="APA">APA</option>
+                <option value="IEEE">IEEE</option>
+              </select>
+            </div>
+            <div class="col">
+              <label for="venue">Target Venue (optional)</label>
+              <input type="text" id="venue" placeholder="e.g., workshop, journal" />
+            </div>
+            <div class="col">
+              <label for="words">Target Words</label>
+              <input type="text" id="words" placeholder="e.g., 1500" />
+            </div>
+          </div>
+          <div class="row">
+            <button id="plan-btn" type="button">Plan Outline</button>
+            <button id="write-btn" type="button">Write Paper</button>
+            <button id="download-btn" type="button">Download Markdown</button>
+            <span id="paper-status" class="status"></span>
+          </div>
+          <label for="outline">Outline</label>
+          <textarea id="outline" rows="10" placeholder="Outline will appear here. You can edit before writing."></textarea>
+          <label for="paper">Paper</label>
+          <textarea id="paper" rows="14" placeholder="Final paper text will appear here."></textarea>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Tips</h2>
+        <ul>
+          <li>Create an <code>OAI_CONFIG_LIST</code> file in the project root to enable LLMs.</li>
+          <li>If results are empty, your LLM configuration may be missing.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <small>AG2 (AutoGen) demo • FastAPI backend • Vanilla JS frontend</small>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+  </html>

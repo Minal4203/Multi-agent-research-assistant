@@ -1,0 +1,11 @@
+.venv/
+env/
+__pycache__/
+.pytest_cache/
+.trae/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+OAI_CONFIG_LIST
+
