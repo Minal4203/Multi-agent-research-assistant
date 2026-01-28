@@ -1,6 +1,6 @@
 # Multi‑Agent Research Assistant (AutoGen/AG2)
 
-This project demonstrates a beginner‑friendly, modular multi‑agent research assistant built with AutoGen (AG2). It defines four roles and orchestrates them sequentially:
+This project demonstrates a modular multi‑agent research assistant built with AutoGen (AG2). It defines four roles and orchestrates them sequentially:
 
 - User: human proxy that starts the task and optionally executes code
 - Researcher: plans and gathers information using the LLM (optionally tools)
