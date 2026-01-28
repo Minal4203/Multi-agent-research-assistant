@@ -6,6 +6,31 @@ This project demonstrates a beginner‑friendly, modular multi‑agent research 
 - Researcher: plans and gathers information using the LLM (optionally tools)
 - Analyzer: critiques, validates, and synthesizes findings
 - Writer: composes the final deliverable in structured form
+  # input-output:
+  input(user-query):
+  Compare popular LLM agent frameworks and recommend the most suitable one for a small development team.
+system output(condensed):
+  The system performed a multi-stage research workflow:
+  1. Research:
+   - Identified major LLM agent frameworks including AutoGen (AG2), LangChain,
+     LangGraph, and CrewAI.
+ 2. Analysis:
+   - Compared frameworks based on orchestration capability, ease of use,
+     scalability, and learning curve.
+ 3. Key Findings:
+   - AutoGen (AG2): Strong multi-agent orchestration and human-in-the-loop support,
+     suitable for research-heavy workflows.
+   - LangChain: Large ecosystem and integrations, but can become complex.
+   - LangGraph: Robust stateful workflows, higher design complexity.
+   - CrewAI: Simple role-based agents, ideal for small teams.
+ 4. Recommendation:
+   - CrewAI for quick adoption and small teams.
+   - AutoGen (AG2) for advanced multi-agent research systems.
+
+ 5. Additional Output:
+   - Generated a structured research summary.
+   - Produced a research paper outline including abstract, methodology, and results sections.
+
 
 ## Prerequisites
 
